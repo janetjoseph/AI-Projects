@@ -1,0 +1,13 @@
+target/
+*.class
+.settings/
+.project
+.classpath
+.factorypath
+.idea/
+*.iml
+*.iws
+.vscode/
+bin/
+apache-maven-3.9.9/
+maven.zip
